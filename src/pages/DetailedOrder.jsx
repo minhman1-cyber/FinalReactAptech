@@ -1,5 +1,17 @@
+import { useState } from "react";
 import styles from "./../assets/css/detailedorder.module.css";
+import { useEffect } from "react";
 function DetailedOrder(){
+    const [deltailedOrder, setDetailedOrder] = useState({});
+    const getDetailedOrder = async()=>{
+        const url = "/detailedorderapi.json";
+        const rs = await fetch(url);
+        const data = await rs.json();
+        setDetailedOrder(data);
+    }
+    useEffect(()=>{
+        getDetailedOrder();
+    }, [])
     return(
         <>
             <section className={styles.page_title}>
@@ -40,20 +52,20 @@ function DetailedOrder(){
                 <h3>Order details</h3>
                 <table className={styles.details_table}>
                     <tr>
-                    <td>Wild Wicked Things × 2</td>
-                    <td>$42.00</td>
+                    <td><span>{deltailedOrder?.name}</span> × <span>{deltailedOrder?.qty}</span></td>
+                    <td>$<span>{deltailedOrder?.total}</span></td>
                     </tr>
                     <tr>
                     <td>Subtotal:</td>
-                    <td>$42.00</td>
+                    <td>$<span>{deltailedOrder?.subtotal}</span></td>
                     </tr>
                     <tr>
                     <td>Payment method:</td>
-                    <td>Cash on delivery</td>
+                    <td><span>{deltailedOrder?.paymentMethod}</span></td>
                     </tr>
                     <tr>
                     <td><strong>Total</strong></td>
-                    <td><strong>$42.00</strong></td>
+                    <td><strong>$<span>{deltailedOrder?.total}</span></strong></td>
                     </tr>
                 </table>
                 </div>

@@ -6,6 +6,7 @@ import Header from './component/header'
 import Footer from './component/footer'
 import Checkout from './pages/checkout'
 import DetailedOrder from './pages/DetailedOrder'
+import { Route, Routes } from 'react-router-dom'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,7 +14,10 @@ function App() {
   return (
     <>
       <Header></Header>
-      <DetailedOrder></DetailedOrder>
+      <Routes>
+        <Route path='/' Component={Checkout}></Route>
+        <Route path='/pages' Component={DetailedOrder}></Route>
+      </Routes>
       <Footer></Footer>
     </>
   )

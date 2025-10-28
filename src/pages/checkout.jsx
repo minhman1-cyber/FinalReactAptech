@@ -1,5 +1,17 @@
+import { useState } from "react";
 import styles from "./../assets/css/checkout.module.css";
+import { useEffect } from "react";
 function Checkout(){
+    const [checkOut, setCheckOut] = useState({});
+    const loadCheckOut = async () =>{
+        const url = "/checkoutapi.json";
+        const rs = await fetch(url);
+        const data = await rs.json();
+        setCheckOut(data);
+    }
+    useEffect(()=>{
+        loadCheckOut();
+    }, [])
     return(
         <>
             <section className={styles.page_title}>
@@ -90,22 +102,22 @@ function Checkout(){
                     <h2>Your order</h2>
                     <div className={styles.summary_box}>
                         <div className={styles.item}>
-                            <span>Mother of Rome × 1</span>
-                            <span>$44.00</span>
+                            <span><span>{checkOut?.name}</span> × <span>{checkOut?.qty}</span></span>
+                            <span>{checkOut?.price}</span>
                         </div>
                         <div className={styles.item}>
                             <span>Subtotal</span>
-                            <span>$44.00</span>
+                            <span>${checkOut?.subtotal}</span>
                         </div>
                         <div className={`${styles.item} ${styles.total}`}>
                             <span>Total</span>
-                            <span>$44.00</span>
+                            <span>${(checkOut?.price || 0) * (checkOut?.qty || 0)}</span>
                         </div>
                     </div>
 
                     <div className={styles.payment}>
                         <h3>Payment</h3>
-                        <label><input type="radio" name="payment" checked /> Cash on delivery</label>
+                        <label><input type="radio" name="payment" /> Cash on delivery</label>
                         <label><input type="radio" name="payment" /> PayPal</label>
                         <button type="button" className={styles.btn}>Place order</button>
                     </div>
