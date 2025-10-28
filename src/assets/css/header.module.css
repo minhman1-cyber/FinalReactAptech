@@ -1,0 +1,32 @@
+.header {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 4rem;
+    background: transparent;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.logo span {
+    font-weight: 400;
+    color: #333;
+}
+.nav_left a{
+    padding: 10px
+}
+.nav a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.nav a.active {
+    border-bottom: 1px solid #333;
+}

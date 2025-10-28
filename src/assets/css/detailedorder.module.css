@@ -1,0 +1,117 @@
+.page_title {
+    height: 20vh;
+    text-align: center;
+    padding: 10rem 0;
+    background-color: #f0eee3;
+}
+
+.page_title h1 {
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.page_title .arrow {
+    margin-top: 0.5rem;
+}
+
+.steps {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+.step .num{
+    color: #ffffff;
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    font-size: 16px;
+    border-radius: 50%;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+.active .num{
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    font-size: 16px;
+    border-radius: 50%;
+    background-color: cadetblue;
+    text-align: center;
+}
+
+.step {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+.step.active {
+    color: #000;
+    font-weight: bold;
+}
+/* ORDER SECTION */
+    .order_summary {
+      width: min(1100px, 92%);
+      margin: 0 auto 80px;
+    }
+
+    .thankyou {
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .order_info {
+      background: #f3eee4;
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .order_info div {
+      flex: 1;
+      border-right: 1px solid var(--border-light);
+    }
+    .order_info div:last-child {
+      border-right: none;
+    }
+
+    .order_info small {
+      display: block;
+      color: #777;
+      font-size: 0.8rem;
+      margin-bottom: 5px;
+    }
+
+    .order_details {
+      margin-top: 40px;
+    }
+
+    .order_details h3 {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+    }
+
+    .details_table {
+      background: #f3eee4;
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    .details_table td {
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .details_table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .details_table td:last-child {
+      text-align: right;
+    }
