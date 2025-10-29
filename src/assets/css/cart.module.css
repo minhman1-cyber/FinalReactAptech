@@ -1,0 +1,73 @@
+/* Page Title */
+.page_title {
+    height: 20vh;
+    text-align: center;
+    padding: 10rem 0;
+    background-color: #f0eee3;
+}
+
+.page_title h1 {
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.page_title .arrow {
+    margin-top: 0.5rem;
+}
+
+/*page subtitle*/
+.page_subtitle{
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2rem;
+}
+
+.page_subtitle a{
+    color: #000;
+    text-decoration: none;
+}
+
+.page_subtitle p{
+    padding: 2rem;
+}
+
+/* Steps */
+.steps {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+.step .num{
+    color: #ffffff;
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    font-size: 16px;
+    border-radius: 50%;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+.active .num{
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    font-size: 16px;
+    border-radius: 50%;
+    background-color: cadetblue;
+    text-align: center;
+}
+
+.step {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+.step.active {
+    color: #000;
+    font-weight: bold;
+}

@@ -119,7 +119,7 @@ function Checkout(){
                         <h3>Payment</h3>
                         <label><input type="radio" name="payment" /> Cash on delivery</label>
                         <label><input type="radio" name="payment" /> PayPal</label>
-                        <button type="button" className={styles.btn}>Place order</button>
+                        <button onClick={() => {window.location.href = "/detailedOrder"}} type="button" className={styles.btn}>Place order</button>
                     </div>
                 </aside>
             </main>

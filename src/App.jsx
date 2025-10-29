@@ -7,6 +7,10 @@ import Footer from './component/footer'
 import Checkout from './pages/checkout'
 import DetailedOrder from './pages/DetailedOrder'
 import { Route, Routes } from 'react-router-dom'
+import Cart from './pages/cart'
+import HomeTeam from './pages/HomeTeam'
+import DetailTeam from './pages/DetailTeam'
+import ProductList from './pages/product'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,8 +19,12 @@ function App() {
     <>
       <Header></Header>
       <Routes>
-        <Route path='/' Component={Checkout}></Route>
-        <Route path='/pages' Component={DetailedOrder}></Route>
+        <Route path='/' Component={HomeTeam}></Route>
+        <Route path='/detailedOrder' Component={DetailedOrder}></Route>
+        <Route path='/cart' Component={Cart}></Route>
+        <Route path='/detail' Component={DetailTeam}></Route>
+        <Route path='/product' Component={ProductList}></Route>
+        <Route path='/checkOut' Component={Checkout}></Route>
       </Routes>
       <Footer></Footer>
     </>

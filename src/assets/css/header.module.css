@@ -8,24 +8,37 @@
     background: transparent;
 }
 
-.logo {
-    font-size: 1.4rem;
-    font-weight: bold;
+.header1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 4rem;
+    background: transparent;
 }
 
-.logo span {
-    font-weight: 400;
-    color: #333;
+.logo{
+    width: 20%;
+}
+
+.logo img {
+    width: 50%;
+}
+.nav_left {
+    width: 20%;
+    text-align: right;
 }
 .nav_left a{
-    padding: 10px
+    font-size: 1.3rem;
+    padding: 10px;
+    color: black;
 }
 .nav a {
     cursor: pointer;
     margin-left: 1.5rem;
     text-decoration: none;
     color: #333;
-    font-size: 0.9rem;
+    font-size: 1.1rem;
 }
 
 .nav a:hover {

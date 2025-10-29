@@ -22,29 +22,29 @@ function DetailedOrder(){
             <section className={styles.steps}>
                 <div className={`${styles.step} ${styles.active}`}><span className={styles.num}>1</span> Shopping Cart</div>
                 <div className={`${styles.step} ${styles.active}`}><span className={styles.num}>2</span> Payment & Delivery Options</div>
-                <div className={`${styles.step}`}><span className={styles.num}>3</span> Order Received</div>
+                <div className={`${styles.step} ${styles.active}`}><span className={styles.num}>3</span> Order Received</div>
             </section>
 
             <section className={styles.order_summary}>
                 <p className={styles.thankyou}>Thank you. Your order has been received.</p>
 
                 <div className={styles.order_info}>
-                <div>
-                    <small>ORDER NUMBER</small>
-                    79094
-                </div>
-                <div>
-                    <small>DATE</small>
-                    Oct 19, 2025
-                </div>
-                <div>
-                    <small>TOTAL</small>
-                    $42.00
-                </div>
-                <div>
-                    <small>PAYMENT METHOD</small>
-                    Cash on delivery
-                </div>
+                    <div>
+                        <small>ORDER NUMBER</small>
+                        79094
+                    </div>
+                    <div>
+                        <small>DATE</small>
+                        Oct 19, 2025
+                    </div>
+                    <div>
+                        <small>TOTAL</small>
+                        $42.00
+                    </div>
+                    <div>
+                        <small>PAYMENT METHOD</small>
+                        Cash on delivery
+                    </div>
                 </div>
 
                 <div className={styles.order_details}>
